@@ -1,6 +1,6 @@
 # laravel-geoip
 
-> Part of **OzSuite**, open-source packages for Laravel Rust by Özkan Özcan. See [all OzSuite packages](https://github.com/ozkanozcan/laravel-rust-packages).
+> Part of **OzSuite**, open-source packages for Laravel Rust by Özkan Özcan. A community package, not an official Laravel package. See [all OzSuite packages](https://github.com/ozkanozcan/laravel-rust-packages).
 
 IP geolocation for [Laravel Rust](https://laravel.com/rust): country, city, coordinates, time zone and currency for
 an IP address, from a local MaxMind GeoLite2 database or from MaxMind's web service, ipinfo.io and ip-api.com, with
