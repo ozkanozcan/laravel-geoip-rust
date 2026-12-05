@@ -8,7 +8,7 @@ fallbacks, caching and a default location for local addresses. It is the counter
 [`torann/geoip`](https://github.com/Torann/laravel-geoip) and
 [`stevebauman/location`](https://github.com/stevebauman/location), and the core works without the framework.
 
-> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x) is in beta and its API may change before 1.0. All framework
+> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x and 0.2.x) is in beta and its API may change before 1.0. All framework
 > code in this crate lives in the `integration` module behind the `laravel` feature, so a framework change only
 > touches that layer. The lookup core does not depend on the framework.
 
